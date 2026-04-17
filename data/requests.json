@@ -1,0 +1,60 @@
+[
+  {
+    "id": "req_cc6549e81675",
+    "employee_id": "emp_alice",
+    "policy_version_id": "pv_e457e2edddd6",
+    "category": "Vacation",
+    "interval": {
+      "start": "2026-07-01",
+      "end": "2026-07-07",
+      "type": "FullDays"
+    },
+    "charged": 1920,
+    "status": {
+      "approver": "admin_sam",
+      "at": "2026-04-16T21:02:56.483642+00:00",
+      "type": "Approved"
+    },
+    "reason": "Summer trip",
+    "submitted_at": "2026-04-16T21:02:56.333340+00:00"
+  },
+  {
+    "id": "req_b365af6fb6af",
+    "employee_id": "emp_alice",
+    "policy_version_id": "pv_33a38201680e",
+    "category": "Sick",
+    "interval": {
+      "date": "2026-05-14",
+      "start_minute": 540,
+      "end_minute": 780,
+      "type": "PartialDay"
+    },
+    "charged": 240,
+    "status": {
+      "approver": "system",
+      "at": "2026-04-16T21:02:56.632480+00:00",
+      "type": "Approved"
+    },
+    "reason": "Doctor appointment",
+    "submitted_at": "2026-04-16T21:02:56.632480+00:00"
+  },
+  {
+    "id": "req_94e85974e539",
+    "employee_id": "emp_alice",
+    "policy_version_id": "pv_bcfdcd978dce",
+    "category": "Wellness",
+    "interval": {
+      "start": "2026-10-15",
+      "end": "2026-10-15",
+      "type": "FullDays"
+    },
+    "charged": 480,
+    "status": {
+      "approver": "system",
+      "at": "2026-04-16T21:02:56.789510+00:00",
+      "type": "Approved"
+    },
+    "reason": "Mental health day",
+    "submitted_at": "2026-04-16T21:02:56.789510+00:00"
+  }
+]

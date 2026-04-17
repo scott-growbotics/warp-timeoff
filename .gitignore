@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Node / Remotion
+video-remotion/node_modules/
+video-remotion/out/
+video-remotion/.cache/
+
+# OS / IDE
+.DS_Store
+.idea/
+
+# Secrets / local env
+.env
+.env.*
+
+# Misc
+*.log

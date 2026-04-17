@@ -1,0 +1,37 @@
+[
+  {
+    "id": "asgn_b35cb4b94a33",
+    "employee_id": "emp_alice",
+    "policy_id": "pol_177b069617f7",
+    "effective_start": "2026-01-01",
+    "effective_end": null
+  },
+  {
+    "id": "asgn_60dab1c13883",
+    "employee_id": "emp_alice",
+    "policy_id": "pol_a1bec668d71d",
+    "effective_start": "2026-01-01",
+    "effective_end": null
+  },
+  {
+    "id": "asgn_1fd8d4077031",
+    "employee_id": "emp_alice",
+    "policy_id": "pol_5d41c6e0fb84",
+    "effective_start": "2026-01-01",
+    "effective_end": null
+  },
+  {
+    "id": "asgn_b3902adff479",
+    "employee_id": "emp_bob",
+    "policy_id": "pol_177b069617f7",
+    "effective_start": "2026-01-01",
+    "effective_end": null
+  },
+  {
+    "id": "asgn_8424a243b1e6",
+    "employee_id": "emp_cleo",
+    "policy_id": "pol_177b069617f7",
+    "effective_start": "2026-07-01",
+    "effective_end": null
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "emp_alice",
+    "company_id": "acme",
+    "name": "Alice Chen",
+    "joined_on": "2026-01-01",
+    "minutes_per_day": 480,
+    "working_days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "emp_bob",
+    "company_id": "acme",
+    "name": "Bob Patel",
+    "joined_on": "2026-01-01",
+    "minutes_per_day": 360,
+    "working_days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "emp_cleo",
+    "company_id": "acme",
+    "name": "Cleo Nguyen",
+    "joined_on": "2026-07-01",
+    "minutes_per_day": 480,
+    "working_days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+]

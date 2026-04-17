@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pol_177b069617f7",
+    "company_id": "acme",
+    "name": "Vacation",
+    "category": "Vacation"
+  },
+  {
+    "id": "pol_a1bec668d71d",
+    "company_id": "acme",
+    "name": "Sick",
+    "category": "Sick"
+  },
+  {
+    "id": "pol_5d41c6e0fb84",
+    "company_id": "acme",
+    "name": "Wellness",
+    "category": "Wellness"
+  }
+]

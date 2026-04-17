@@ -1,0 +1,223 @@
+{
+  "companies": [
+    {
+      "id": "warp",
+      "name": "Warp"
+    }
+  ],
+  "employees": [
+    {
+      "id": "alice",
+      "company_id": "warp",
+      "name": "Alice",
+      "joined_on": "2024-06-01",
+      "minutes_per_day": 480,
+      "working_days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bob",
+      "company_id": "warp",
+      "name": "Bob",
+      "joined_on": "2024-01-15",
+      "minutes_per_day": 480,
+      "working_days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "holidays": [
+    {
+      "id": "hol_7b9dd1b8f66a",
+      "company_id": "warp",
+      "date": "2026-01-01",
+      "name": "New Year"
+    },
+    {
+      "id": "hol_1e642ea021bb",
+      "company_id": "warp",
+      "date": "2026-07-04",
+      "name": "Independence Day"
+    }
+  ],
+  "policies": [
+    {
+      "id": "pol_28e399106fa7",
+      "company_id": "warp",
+      "name": "Vacation",
+      "category": "vacation"
+    },
+    {
+      "id": "pol_b766c0c3bf4c",
+      "company_id": "warp",
+      "name": "Sick",
+      "category": "sick"
+    },
+    {
+      "id": "pol_29d7310e4476",
+      "company_id": "warp",
+      "name": "Flex",
+      "category": "flex"
+    }
+  ],
+  "policy_versions": [
+    {
+      "id": "pv_0d9ea5702829",
+      "policy_id": "pol_28e399106fa7",
+      "version": 1,
+      "effective_start": "2025-01-01",
+      "effective_end": null,
+      "body": {
+        "accrual": {
+          "amount": 9600,
+          "period": "yearly",
+          "proration": true
+        },
+        "negative": {},
+        "carryover": {
+          "cap": 2400,
+          "expires_after_days": 90
+        },
+        "approval": "auto",
+        "paid": true,
+        "exclude_holidays": true
+      },
+      "created_at": "2026-04-17T00:48:44.107433Z"
+    },
+    {
+      "id": "pv_c6c4e260e071",
+      "policy_id": "pol_b766c0c3bf4c",
+      "version": 1,
+      "effective_start": "2025-01-01",
+      "effective_end": null,
+      "body": {
+        "accrual": {
+          "earn": 60,
+          "per_worked": 1800
+        },
+        "negative": {
+          "floor": 960
+        },
+        "carryover": {},
+        "approval": "auto",
+        "paid": true,
+        "exclude_holidays": false
+      },
+      "created_at": "2026-04-17T00:48:44.107723Z"
+    },
+    {
+      "id": "pv_99a06d55a03f",
+      "policy_id": "pol_29d7310e4476",
+      "version": 1,
+      "effective_start": "2025-01-01",
+      "effective_end": null,
+      "body": {
+        "accrual": {},
+        "negative": {},
+        "carryover": {},
+        "approval": "admin",
+        "paid": true,
+        "exclude_holidays": false
+      },
+      "created_at": "2026-04-17T00:48:44.107738Z"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "asgn_8527c882e523",
+      "employee_id": "alice",
+      "policy_id": "pol_28e399106fa7",
+      "effective_start": "2025-01-01",
+      "effective_end": null
+    },
+    {
+      "id": "asgn_5f698cee2dd1",
+      "employee_id": "alice",
+      "policy_id": "pol_b766c0c3bf4c",
+      "effective_start": "2025-01-01",
+      "effective_end": null
+    },
+    {
+      "id": "asgn_70dc2dc19b58",
+      "employee_id": "bob",
+      "policy_id": "pol_28e399106fa7",
+      "effective_start": "2025-01-01",
+      "effective_end": null
+    },
+    {
+      "id": "asgn_d16361ad1320",
+      "employee_id": "bob",
+      "policy_id": "pol_b766c0c3bf4c",
+      "effective_start": "2025-01-01",
+      "effective_end": null
+    }
+  ],
+  "requests": [
+    {
+      "id": "req_205423329d23",
+      "employee_id": "alice",
+      "policy_version_id": "pv_0d9ea5702829",
+      "category": "vacation",
+      "interval": {
+        "start": "2026-07-06",
+        "end": "2026-07-10"
+      },
+      "charged": 2400,
+      "status": {
+        "approver": "system",
+        "at": "2026-04-17T00:48:44.107830Z"
+      },
+      "reason": "summer",
+      "submitted_at": "2026-04-17T00:48:44.107830Z"
+    }
+  ],
+  "grants": [
+    {
+      "id": "grnt_1e459a65ea8b",
+      "employee_id": "alice",
+      "category": "vacation",
+      "minutes": 9600,
+      "source": {
+        "policy_version_id": "pv_0d9ea5702829",
+        "period_start": "2026-01-01",
+        "period_end": "2026-12-31"
+      },
+      "granted_on": "2026-01-01",
+      "expires_on": "2026-12-31"
+    },
+    {
+      "id": "grnt_b5fa63d20d5f",
+      "employee_id": "bob",
+      "category": "vacation",
+      "minutes": 9600,
+      "source": {
+        "policy_version_id": "pv_0d9ea5702829",
+        "period_start": "2026-01-01",
+        "period_end": "2026-12-31"
+      },
+      "granted_on": "2026-01-01",
+      "expires_on": "2026-12-31"
+    }
+  ],
+  "consumptions": [
+    {
+      "id": "cons_d1abd9fc0041",
+      "grant_id": "grnt_1e459a65ea8b",
+      "request_id": "req_205423329d23",
+      "minutes": 2400,
+      "status": {
+        "at": "2026-04-17T00:48:44.107830Z"
+      },
+      "at": "2026-04-17T00:48:44.107852Z"
+    }
+  ]
+}

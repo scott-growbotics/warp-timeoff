@@ -1,0 +1,103 @@
+[
+  {
+    "id": "pv_e457e2edddd6",
+    "policy_id": "pol_177b069617f7",
+    "version": 1,
+    "effective_start": "2026-01-01",
+    "effective_end": "2026-12-31",
+    "body": {
+      "accrual": {
+        "amount": 9600,
+        "period": "yearly",
+        "proration": true,
+        "type": "PerTime"
+      },
+      "negative": {
+        "type": "Disallow"
+      },
+      "carryover": {
+        "cap": 2400,
+        "expires_after_days": 90,
+        "type": "Carryover"
+      },
+      "approval": "admin",
+      "paid": true,
+      "exclude_holidays": true
+    },
+    "created_at": "2026-04-16T21:02:54.571074+00:00"
+  },
+  {
+    "id": "pv_33a38201680e",
+    "policy_id": "pol_a1bec668d71d",
+    "version": 1,
+    "effective_start": "2026-01-01",
+    "effective_end": null,
+    "body": {
+      "accrual": {
+        "earn": 60,
+        "per_worked": 1440,
+        "type": "PerWorked"
+      },
+      "negative": {
+        "floor": 480,
+        "type": "Allow"
+      },
+      "carryover": {
+        "type": "NoCarryover"
+      },
+      "approval": "auto",
+      "paid": true,
+      "exclude_holidays": true
+    },
+    "created_at": "2026-04-16T21:02:54.725545+00:00"
+  },
+  {
+    "id": "pv_bcfdcd978dce",
+    "policy_id": "pol_5d41c6e0fb84",
+    "version": 1,
+    "effective_start": "2026-01-01",
+    "effective_end": null,
+    "body": {
+      "accrual": {
+        "type": "Unlimited"
+      },
+      "negative": {
+        "type": "Disallow"
+      },
+      "carryover": {
+        "type": "NoCarryover"
+      },
+      "approval": "auto",
+      "paid": true,
+      "exclude_holidays": true
+    },
+    "created_at": "2026-04-16T21:02:54.884773+00:00"
+  },
+  {
+    "id": "pv_f0ee7512a243",
+    "policy_id": "pol_177b069617f7",
+    "version": 2,
+    "effective_start": "2027-01-01",
+    "effective_end": null,
+    "body": {
+      "accrual": {
+        "amount": 11520,
+        "period": "yearly",
+        "proration": true,
+        "type": "PerTime"
+      },
+      "negative": {
+        "type": "Disallow"
+      },
+      "carryover": {
+        "cap": 2400,
+        "expires_after_days": 90,
+        "type": "Carryover"
+      },
+      "approval": "admin",
+      "paid": true,
+      "exclude_holidays": true
+    },
+    "created_at": "2026-04-16T21:02:56.951366+00:00"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "hol_b432c64bd7ec",
+    "company_id": "acme",
+    "date": "2026-07-03",
+    "name": "Independence Day (obs)"
+  },
+  {
+    "id": "hol_746e66a5f1a9",
+    "company_id": "acme",
+    "date": "2026-11-26",
+    "name": "Thanksgiving"
+  },
+  {
+    "id": "hol_df0f921977a8",
+    "company_id": "acme",
+    "date": "2026-12-25",
+    "name": "Christmas"
+  }
+]

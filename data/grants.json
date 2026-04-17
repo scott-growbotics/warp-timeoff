@@ -1,0 +1,58 @@
+[
+  {
+    "id": "grnt_e37c72fdb064",
+    "employee_id": "emp_alice",
+    "category": "Vacation",
+    "minutes": 9600,
+    "source": {
+      "policy_version_id": "pv_e457e2edddd6",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "type": "AccruedGrant"
+    },
+    "granted_on": "2026-01-01",
+    "expires_on": "2026-12-31"
+  },
+  {
+    "id": "grnt_690837001d4c",
+    "employee_id": "emp_bob",
+    "category": "Vacation",
+    "minutes": 9600,
+    "source": {
+      "policy_version_id": "pv_e457e2edddd6",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "type": "AccruedGrant"
+    },
+    "granted_on": "2026-01-01",
+    "expires_on": "2026-12-31"
+  },
+  {
+    "id": "grnt_ca87a0d02438",
+    "employee_id": "emp_cleo",
+    "category": "Vacation",
+    "minutes": 4839,
+    "source": {
+      "policy_version_id": "pv_e457e2edddd6",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "type": "AccruedGrant"
+    },
+    "granted_on": "2026-07-01",
+    "expires_on": "2026-12-31"
+  },
+  {
+    "id": "grnt_4afce73687f7",
+    "employee_id": "emp_alice",
+    "category": "Sick",
+    "minutes": 3600,
+    "source": {
+      "policy_version_id": "pv_33a38201680e",
+      "event_id": "pay_2026_q1",
+      "worked": 86400,
+      "type": "PayrollGrant"
+    },
+    "granted_on": "2026-03-31",
+    "expires_on": null
+  }
+]

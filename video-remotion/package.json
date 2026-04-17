@@ -1,0 +1,22 @@
+{
+  "name": "warp-timeoff-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone product demo video for the Warp Employee Time Off Tracking take-home.",
+  "scripts": {
+    "capture": "python capture.py",
+    "studio": "remotion studio",
+    "build": "npm run capture && remotion render Demo out/demo.mp4",
+    "render": "remotion render Demo out/demo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.448",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.448"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.6.3"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "cons_944d4c11e368",
+    "grant_id": "grnt_e37c72fdb064",
+    "request_id": "req_cc6549e81675",
+    "minutes": 1920,
+    "status": {
+      "at": "2026-04-16T21:02:56.483642+00:00",
+      "type": "Committed"
+    },
+    "at": "2026-04-16T21:02:56.333988+00:00"
+  },
+  {
+    "id": "cons_c708af71eba7",
+    "grant_id": "grnt_4afce73687f7",
+    "request_id": "req_b365af6fb6af",
+    "minutes": 240,
+    "status": {
+      "at": "2026-04-16T21:02:56.632480+00:00",
+      "type": "Committed"
+    },
+    "at": "2026-04-16T21:02:56.633980+00:00"
+  }
+]
